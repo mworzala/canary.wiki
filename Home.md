@@ -1,1 +1,3 @@
-Welcome to the canary wiki!
+Initial wiki sync test
+
+test2
